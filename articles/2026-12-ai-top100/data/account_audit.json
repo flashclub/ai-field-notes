@@ -1,0 +1,401 @@
+[
+  {
+    "handle": "OpenAI",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "sama",
+    "userOk": true,
+    "followers": 6558903,
+    "verified": true,
+    "tlCount": 17
+  },
+  {
+    "handle": "AnthropicAI",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "DarioAmodei",
+    "userOk": true,
+    "followers": 993922,
+    "verified": true,
+    "tlCount": 0
+  },
+  {
+    "handle": "GoogleDeepMind",
+    "userOk": true,
+    "followers": 1684419,
+    "verified": false,
+    "tlCount": 0
+  },
+  {
+    "handle": "demishassabis",
+    "userOk": true,
+    "followers": 1986582,
+    "verified": true,
+    "tlCount": 0
+  },
+  {
+    "handle": "sundarpichai",
+    "userOk": true,
+    "followers": 11902185,
+    "verified": true,
+    "tlCount": 12
+  },
+  {
+    "handle": "Google",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 8
+  },
+  {
+    "handle": "xai",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "AIatMeta",
+    "userOk": true,
+    "followers": 909740,
+    "verified": true,
+    "tlCount": 13
+  },
+  {
+    "handle": "ylecun",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "Nvidia",
+    "userOk": true,
+    "followers": 2812931,
+    "verified": true,
+    "tlCount": 17
+  },
+  {
+    "handle": "NVIDIAAI",
+    "userOk": true,
+    "followers": 409708,
+    "verified": true,
+    "tlCount": 0
+  },
+  {
+    "handle": "satyanadella",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "OfficialLoganK",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "karpathy",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "gdb",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "ilyasut",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "alexandr_wang",
+    "userOk": true,
+    "followers": 1001837,
+    "verified": true,
+    "tlCount": 18
+  },
+  {
+    "handle": "AravSrinivas",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "perplexity_ai",
+    "userOk": true,
+    "followers": 520045,
+    "verified": true,
+    "tlCount": 7
+  },
+  {
+    "handle": "cursor_ai",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "midjourney",
+    "userOk": true,
+    "followers": 469355,
+    "verified": true,
+    "tlCount": 18
+  },
+  {
+    "handle": "runwayml",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "Figure_robot",
+    "userOk": true,
+    "followers": 228337,
+    "verified": false,
+    "tlCount": 0
+  },
+  {
+    "handle": "Tesla_Optimus",
+    "userOk": true,
+    "followers": 673850,
+    "verified": true,
+    "tlCount": 20
+  },
+  {
+    "handle": "theworldlabs",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 4
+  },
+  {
+    "handle": "drfeifei",
+    "userOk": true,
+    "followers": 1121177,
+    "verified": true,
+    "tlCount": 0
+  },
+  {
+    "handle": "huggingface",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "ClementDelangue",
+    "userOk": true,
+    "followers": 748555,
+    "verified": true,
+    "tlCount": 19
+  },
+  {
+    "handle": "MistralAI",
+    "userOk": true,
+    "followers": 249259,
+    "verified": true,
+    "tlCount": 0
+  },
+  {
+    "handle": "OpenRouterAI",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "vercel",
+    "userOk": true,
+    "followers": 483960,
+    "verified": false,
+    "tlCount": 15
+  },
+  {
+    "handle": "bcherny",
+    "userOk": true,
+    "followers": 665582,
+    "verified": true,
+    "tlCount": 14
+  },
+  {
+    "handle": "amasad",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 19
+  },
+  {
+    "handle": "levelsio",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "steipete",
+    "userOk": true,
+    "followers": 624389,
+    "verified": true,
+    "tlCount": 17
+  },
+  {
+    "handle": "rowancheung",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 11
+  },
+  {
+    "handle": "kimmonismus",
+    "userOk": true,
+    "followers": 171043,
+    "verified": true,
+    "tlCount": 17
+  },
+  {
+    "handle": "scaling01",
+    "userOk": true,
+    "followers": 67349,
+    "verified": true,
+    "tlCount": 13
+  },
+  {
+    "handle": "GaryMarcus",
+    "userOk": true,
+    "followers": 264732,
+    "verified": true,
+    "tlCount": 19
+  },
+  {
+    "handle": "emollick",
+    "userOk": true,
+    "followers": 445633,
+    "verified": true,
+    "tlCount": 11
+  },
+  {
+    "handle": "swyx",
+    "userOk": true,
+    "followers": 227765,
+    "verified": true,
+    "tlCount": 10
+  },
+  {
+    "handle": "deepseek_ai",
+    "userOk": true,
+    "followers": 1261372,
+    "verified": true,
+    "tlCount": 7
+  },
+  {
+    "handle": "Alibaba_Qwen",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 18
+  },
+  {
+    "handle": "Kimi_Moonshot",
+    "userOk": true,
+    "followers": 399561,
+    "verified": false,
+    "tlCount": 17
+  },
+  {
+    "handle": "ZhipuAI_Global",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "Zai_org",
+    "userOk": true,
+    "followers": 176562,
+    "verified": false,
+    "tlCount": 15
+  },
+  {
+    "handle": "MiniMax__AI",
+    "userOk": true,
+    "followers": 144534,
+    "verified": true,
+    "tlCount": 16
+  },
+  {
+    "handle": "Kling_ai",
+    "userOk": true,
+    "followers": 146102,
+    "verified": true,
+    "tlCount": 19
+  },
+  {
+    "handle": "ByteDance_Seed",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "TencentHunyuan",
+    "userOk": true,
+    "followers": 62459,
+    "verified": true,
+    "tlCount": 20
+  },
+  {
+    "handle": "ManusAI_HQ",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 0
+  },
+  {
+    "handle": "op7418",
+    "userOk": true,
+    "followers": 193739,
+    "verified": true,
+    "tlCount": 15
+  },
+  {
+    "handle": "dotey",
+    "userOk": false,
+    "followers": null,
+    "verified": null,
+    "tlCount": 17
+  },
+  {
+    "handle": "oran_ge",
+    "userOk": true,
+    "followers": 191161,
+    "verified": true,
+    "tlCount": 17
+  },
+  {
+    "handle": "waylybaye",
+    "userOk": true,
+    "followers": 167016,
+    "verified": true,
+    "tlCount": 0
+  }
+]

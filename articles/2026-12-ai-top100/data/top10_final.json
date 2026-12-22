@@ -1,0 +1,1312 @@
+[
+  {
+    "rank": 1,
+    "id": "grok_imagine_launch_r_rated",
+    "title": "xAI Grok Imagine 视频生成上线与「R级电影级自由度」全网刷屏",
+    "date": "2026-03-12",
+    "month": "2026-03",
+    "category": "多模态视频",
+    "region": "海外",
+    "summary": "Grok Imagine 1.0/1.5 携 10 秒原生音频视频生成上线，马斯克公开定调「R级电影允许的内容皆可生成」，引爆海量创作与内容边界争议。",
+    "matchedCount": 20,
+    "top30Count": 20,
+    "uniqueAuthorsTop30": 3,
+    "rawViews": 548700620,
+    "organicViews": 548700620,
+    "promoViews": 0,
+    "peakViews": 85142070,
+    "totalFav": 1227842,
+    "totalRt": 102337,
+    "totalBm": 115561,
+    "totalEng": 1567192,
+    "bmRatePct": 9.4,
+    "rtRatePct": 8.3,
+    "anchor": {
+      "url": "https://x.com/elonmusk/status/2031989543529038103",
+      "author": "elonmusk",
+      "views": 85142070,
+      "fav": 142659
+    },
+    "topTweets": [
+      {
+        "id": "2031989543529038103",
+        "url": "https://x.com/elonmusk/status/2031989543529038103",
+        "author": "elonmusk",
+        "createdAt": "Thu Mar 12 07:03:54 +0000 2026",
+        "views": 85142070,
+        "fav": 142659,
+        "rt": 5547,
+        "bm": 10909
+      },
+      {
+        "id": "2036693879270064369",
+        "url": "https://x.com/elonmusk/status/2036693879270064369",
+        "author": "elonmusk",
+        "createdAt": "Wed Mar 25 06:37:15 +0000 2026",
+        "views": 82511222,
+        "fav": 98603,
+        "rt": 5339,
+        "bm": 3045
+      },
+      {
+        "id": "2016539664782422428",
+        "url": "https://x.com/elonmusk/status/2016539664782422428",
+        "author": "elonmusk",
+        "createdAt": "Wed Jan 28 15:51:36 +0000 2026",
+        "views": 64124490,
+        "fav": 103036,
+        "rt": 5569,
+        "bm": 17740
+      },
+      {
+        "id": "2062337074368508253",
+        "url": "https://x.com/elonmusk/status/2062337074368508253",
+        "author": "elonmusk",
+        "createdAt": "Thu Jun 04 00:54:09 +0000 2026",
+        "views": 63367768,
+        "fav": 168800,
+        "rt": 12131,
+        "bm": 17757
+      },
+      {
+        "id": "2050310001600893382",
+        "url": "https://x.com/elonmusk/status/2050310001600893382",
+        "author": "elonmusk",
+        "createdAt": "Fri May 01 20:22:51 +0000 2026",
+        "views": 50847690,
+        "fav": 59271,
+        "rt": 5190,
+        "bm": 18767
+      },
+      {
+        "id": "2016974845477568675",
+        "url": "https://x.com/elonmusk/status/2016974845477568675",
+        "author": "elonmusk",
+        "createdAt": "Thu Jan 29 20:40:51 +0000 2026",
+        "views": 43648024,
+        "fav": 49552,
+        "rt": 3547,
+        "bm": 2148
+      },
+      {
+        "id": "2036031829946544296",
+        "url": "https://x.com/elonmusk/status/2036031829946544296",
+        "author": "elonmusk",
+        "createdAt": "Mon Mar 23 10:46:30 +0000 2026",
+        "views": 27635199,
+        "fav": 24478,
+        "rt": 2675,
+        "bm": 922
+      },
+      {
+        "id": "2064920630298853505",
+        "url": "https://x.com/elonmusk/status/2064920630298853505",
+        "author": "elonmusk",
+        "createdAt": "Thu Jun 11 04:00:17 +0000 2026",
+        "views": 23017483,
+        "fav": 85391,
+        "rt": 10679,
+        "bm": 5895
+      },
+      {
+        "id": "2047881966268117064",
+        "url": "https://x.com/elonmusk/status/2047881966268117064",
+        "author": "elonmusk",
+        "createdAt": "Sat Apr 25 03:34:43 +0000 2026",
+        "views": 18222933,
+        "fav": 70401,
+        "rt": 7699,
+        "bm": 7942
+      },
+      {
+        "id": "2068748080623604004",
+        "url": "https://x.com/elonmusk/status/2068748080623604004",
+        "author": "elonmusk",
+        "createdAt": "Sun Jun 21 17:29:12 +0000 2026",
+        "views": 13652078,
+        "fav": 58781,
+        "rt": 7902,
+        "bm": 4668
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "id": "grok_bot_ecosystem",
+    "title": "xAI / SpaceXSI 推出 Grok Bot（AI 数字员工 / 金融托管 / 语音客服）生态扩张",
+    "date": "2026-08-11",
+    "month": "2026-08",
+    "category": "AI Agent 与编程",
+    "region": "海外",
+    "summary": "推出可接管银行卡/邮件/多模型后端（含 Claude Opus 5.5）的 Grok Bot 数字员工体系与 Grok Voice 语音代理，官方账号同步密集推送获海量曝光。",
+    "matchedCount": 70,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 5,
+    "rawViews": 865612174,
+    "organicViews": 506750305,
+    "promoViews": 358861869,
+    "peakViews": 119478500,
+    "totalFav": 854272,
+    "totalRt": 64994,
+    "totalBm": 150405,
+    "totalEng": 1173862,
+    "bmRatePct": 17.6,
+    "rtRatePct": 7.6,
+    "anchor": {
+      "url": "https://x.com/SpaceXSI/status/2051438210065322244",
+      "author": "SpaceXSI",
+      "views": 119478500,
+      "fav": 6415
+    },
+    "topTweets": [
+      {
+        "id": "2051438210065322244",
+        "url": "https://x.com/SpaceXSI/status/2051438210065322244",
+        "author": "SpaceXSI",
+        "createdAt": "Mon May 04 23:05:57 +0000 2026",
+        "views": 119478500,
+        "fav": 6415,
+        "rt": 546,
+        "bm": 1463
+      },
+      {
+        "id": "2107724314451878104",
+        "url": "https://x.com/elonmusk/status/2107724314451878104",
+        "author": "elonmusk",
+        "createdAt": "Wed Oct 07 06:46:50 +0000 2026",
+        "views": 80016222,
+        "fav": 106358,
+        "rt": 7342,
+        "bm": 9953
+      },
+      {
+        "id": "2052529102280880234",
+        "url": "https://x.com/SpaceXSI/status/2052529102280880234",
+        "author": "SpaceXSI",
+        "createdAt": "Thu May 07 23:20:46 +0000 2026",
+        "views": 77044961,
+        "fav": 4801,
+        "rt": 419,
+        "bm": 1086
+      },
+      {
+        "id": "2106787765622800496",
+        "url": "https://x.com/elonmusk/status/2106787765622800496",
+        "author": "elonmusk",
+        "createdAt": "Sun Oct 04 16:45:20 +0000 2026",
+        "views": 63069229,
+        "fav": 40733,
+        "rt": 4213,
+        "bm": 30484
+      },
+      {
+        "id": "2087224798078517251",
+        "url": "https://x.com/bot/status/2087224798078517251",
+        "author": "bot",
+        "createdAt": "Tue Aug 11 17:09:05 +0000 2026",
+        "views": 59052173,
+        "fav": 39393,
+        "rt": 4495,
+        "bm": 16280
+      },
+      {
+        "id": "2120582957782200586",
+        "url": "https://x.com/bot/status/2120582957782200586",
+        "author": "bot",
+        "createdAt": "Wed Nov 11 18:22:30 +0000 2026",
+        "views": 56809870,
+        "fav": 16237,
+        "rt": 1457,
+        "bm": 4615
+      },
+      {
+        "id": "2131804590106431526",
+        "url": "https://x.com/elonmusk/status/2131804590106431526",
+        "author": "elonmusk",
+        "createdAt": "Sat Dec 12 17:33:15 +0000 2026",
+        "views": 48546365,
+        "fav": 126495,
+        "rt": 10824,
+        "bm": 11976
+      },
+      {
+        "id": "2095168633559462197",
+        "url": "https://x.com/bot/status/2095168633559462197",
+        "author": "bot",
+        "createdAt": "Wed Sep 02 15:15:03 +0000 2026",
+        "views": 46001178,
+        "fav": 5134,
+        "rt": 505,
+        "bm": 510
+      },
+      {
+        "id": "2095954887205138597",
+        "url": "https://x.com/bot/status/2095954887205138597",
+        "author": "bot",
+        "createdAt": "Fri Sep 04 19:19:20 +0000 2026",
+        "views": 31288812,
+        "fav": 5599,
+        "rt": 497,
+        "bm": 3527
+      },
+      {
+        "id": "2089802845239587150",
+        "url": "https://x.com/bot/status/2089802845239587150",
+        "author": "bot",
+        "createdAt": "Tue Aug 18 19:53:19 +0000 2026",
+        "views": 27110991,
+        "fav": 4226,
+        "rt": 276,
+        "bm": 545
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "id": "anthropic_sep_safety_resignations",
+    "title": "Anthropic 核心研究员公开辞职潮（@hilbertspaess / @EvanHub）与巨头集体「踩刹车」",
+    "date": "2026-09-09",
+    "month": "2026-09",
+    "category": "安全与伦理",
+    "region": "海外",
+    "summary": "曾任职 OpenAI 与 Anthropic 的预训练研究员 Jacob Coxon 公开辞职炮轰两巨头「赌上人类性命冲刺自我改进超级智能」，单帖破 1.76 亿浏览，迫使 Dario Amodei 与 Sam Altman 公开呼吁「放缓前沿」。",
+    "matchedCount": 52,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 14,
+    "rawViews": 438003304,
+    "organicViews": 438003304,
+    "promoViews": 0,
+    "peakViews": 176221525,
+    "totalFav": 1482115,
+    "totalRt": 261383,
+    "totalBm": 464696,
+    "totalEng": 2366879,
+    "bmRatePct": 31.4,
+    "rtRatePct": 17.6,
+    "anchor": {
+      "url": "https://x.com/hilbertspaess/status/2097476196791709843",
+      "author": "hilbertspaess",
+      "views": 176221525,
+      "fav": 796994
+    },
+    "topTweets": [
+      {
+        "id": "2097476196791709843",
+        "url": "https://x.com/hilbertspaess/status/2097476196791709843",
+        "author": "hilbertspaess",
+        "createdAt": "Wed Sep 09 00:04:29 +0000 2026",
+        "views": 176221525,
+        "fav": 796994,
+        "rt": 165993,
+        "bm": 268550
+      },
+      {
+        "id": "2098773920774074715",
+        "url": "https://x.com/DarioAmodei/status/2098773920774074715",
+        "author": "DarioAmodei",
+        "createdAt": "Sat Sep 12 14:01:10 +0000 2026",
+        "views": 77379656,
+        "fav": 87365,
+        "rt": 16256,
+        "bm": 40083
+      },
+      {
+        "id": "2098097512544444447",
+        "url": "https://x.com/AnthropicAI/status/2098097512544444447",
+        "author": "AnthropicAI",
+        "createdAt": "Thu Sep 10 17:13:22 +0000 2026",
+        "views": 44057056,
+        "fav": 49945,
+        "rt": 11560,
+        "bm": 40881
+      },
+      {
+        "id": "2097497037956891126",
+        "url": "https://x.com/EvanHub/status/2097497037956891126",
+        "author": "EvanHub",
+        "createdAt": "Wed Sep 09 01:27:18 +0000 2026",
+        "views": 43389224,
+        "fav": 58853,
+        "rt": 9803,
+        "bm": 21247
+      },
+      {
+        "id": "2097476203863224394",
+        "url": "https://x.com/hilbertspaess/status/2097476203863224394",
+        "author": "hilbertspaess",
+        "createdAt": "Wed Sep 09 00:04:30 +0000 2026",
+        "views": 27092124,
+        "fav": 131505,
+        "rt": 15769,
+        "bm": 10933
+      },
+      {
+        "id": "2098811563415150910",
+        "url": "https://x.com/sama/status/2098811563415150910",
+        "author": "sama",
+        "createdAt": "Sat Sep 12 16:30:45 +0000 2026",
+        "views": 17249179,
+        "fav": 66934,
+        "rt": 7085,
+        "bm": 10709
+      },
+      {
+        "id": "2125656399392690605",
+        "url": "https://x.com/DarioAmodei/status/2125656399392690605",
+        "author": "DarioAmodei",
+        "createdAt": "Wed Nov 25 18:22:33 +0000 2026",
+        "views": 10754132,
+        "fav": 21536,
+        "rt": 2364,
+        "bm": 13822
+      },
+      {
+        "id": "2098973625252708460",
+        "url": "https://x.com/DavidSacks/status/2098973625252708460",
+        "author": "DavidSacks",
+        "createdAt": "Sun Sep 13 03:14:43 +0000 2026",
+        "views": 9659166,
+        "fav": 71476,
+        "rt": 12153,
+        "bm": 14186
+      },
+      {
+        "id": "2097476208908972230",
+        "url": "https://x.com/hilbertspaess/status/2097476208908972230",
+        "author": "hilbertspaess",
+        "createdAt": "Wed Sep 09 00:04:32 +0000 2026",
+        "views": 9289511,
+        "fav": 91736,
+        "rt": 6740,
+        "bm": 4146
+      },
+      {
+        "id": "2127395811915145423",
+        "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+        "author": "DarioAmodei",
+        "createdAt": "Mon Nov 30 13:34:21 +0000 2026",
+        "views": 7702189,
+        "fav": 17522,
+        "rt": 2401,
+        "bm": 8401
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "id": "gpt6_astra_sep_launch",
+    "title": "OpenAI 发布 GPT-6 Astra 旗舰模型与全能桌面智能体体系（含 dots）",
+    "date": "2026-09-03",
+    "month": "2026-09",
+    "category": "前沿模型与智能体",
+    "region": "海外",
+    "summary": "OpenAI 正式推出 GPT-6 Astra 及后续 6.2/6.3 与常驻代理 dots，主打极速桌面操控与端到端工程能力，官宣主帖单条拿下 1.406 亿浏览。",
+    "matchedCount": 169,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 17,
+    "rawViews": 378534814,
+    "organicViews": 378534814,
+    "promoViews": 0,
+    "peakViews": 140583786,
+    "totalFav": 1143554,
+    "totalRt": 97662,
+    "totalBm": 324289,
+    "totalEng": 1686051,
+    "bmRatePct": 28.4,
+    "rtRatePct": 8.5,
+    "anchor": {
+      "url": "https://x.com/OpenAI/status/2095595741528125780",
+      "author": "OpenAI",
+      "views": 140583786,
+      "fav": 336845
+    },
+    "topTweets": [
+      {
+        "id": "2095595741528125780",
+        "url": "https://x.com/OpenAI/status/2095595741528125780",
+        "author": "OpenAI",
+        "createdAt": "Thu Sep 03 19:32:13 +0000 2026",
+        "views": 140583786,
+        "fav": 336845,
+        "rt": 34927,
+        "bm": 98675
+      },
+      {
+        "id": "2122750124543926515",
+        "url": "https://x.com/OpenAI/status/2122750124543926515",
+        "author": "OpenAI",
+        "createdAt": "Tue Nov 17 17:54:03 +0000 2026",
+        "views": 24641454,
+        "fav": 36175,
+        "rt": 3605,
+        "bm": 5666
+      },
+      {
+        "id": "2131466959531442389",
+        "url": "https://x.com/OpenAI/status/2131466959531442389",
+        "author": "OpenAI",
+        "createdAt": "Fri Dec 11 19:11:38 +0000 2026",
+        "views": 20777453,
+        "fav": 93180,
+        "rt": 9184,
+        "bm": 23209
+      },
+      {
+        "id": "2097010767904084030",
+        "url": "https://x.com/N3onOnYT/status/2097010767904084030",
+        "author": "N3onOnYT",
+        "createdAt": "Mon Sep 07 17:15:02 +0000 2026",
+        "views": 18027934,
+        "fav": 10482,
+        "rt": 464,
+        "bm": 4262
+      },
+      {
+        "id": "2098118191029624911",
+        "url": "https://x.com/OpenAI/status/2098118191029624911",
+        "author": "OpenAI",
+        "createdAt": "Thu Sep 10 18:35:32 +0000 2026",
+        "views": 15703474,
+        "fav": 28831,
+        "rt": 2554,
+        "bm": 20742
+      },
+      {
+        "id": "2104984504133918973",
+        "url": "https://x.com/OpenAI/status/2104984504133918973",
+        "author": "OpenAI",
+        "createdAt": "Tue Sep 29 17:19:49 +0000 2026",
+        "views": 15025390,
+        "fav": 37880,
+        "rt": 3311,
+        "bm": 10298
+      },
+      {
+        "id": "2101118049944543545",
+        "url": "https://x.com/chooi_jeq/status/2101118049944543545",
+        "author": "chooi_jeq",
+        "createdAt": "Sat Sep 19 01:15:54 +0000 2026",
+        "views": 12155800,
+        "fav": 10938,
+        "rt": 1155,
+        "bm": 4155
+      },
+      {
+        "id": "2095596175705399482",
+        "url": "https://x.com/mattshumer_/status/2095596175705399482",
+        "author": "mattshumer_",
+        "createdAt": "Thu Sep 03 19:33:57 +0000 2026",
+        "views": 11824527,
+        "fav": 27921,
+        "rt": 1909,
+        "bm": 14127
+      },
+      {
+        "id": "2102460975790137662",
+        "url": "https://x.com/OpenAI/status/2102460975790137662",
+        "author": "OpenAI",
+        "createdAt": "Tue Sep 22 18:12:13 +0000 2026",
+        "views": 10261198,
+        "fav": 52876,
+        "rt": 5210,
+        "bm": 6207
+      },
+      {
+        "id": "2096583786779770950",
+        "url": "https://x.com/gxjo_dev/status/2096583786779770950",
+        "author": "gxjo_dev",
+        "createdAt": "Sun Sep 06 12:58:22 +0000 2026",
+        "views": 10157832,
+        "fav": 5904,
+        "rt": 142,
+        "bm": 661
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "id": "grok_bikini_nudify_storm",
+    "title": "Grok「一键比基尼/脱衣」病毒梗引爆全球监管风暴（英 Ofcom 调查与西班牙/欧盟重拳限制）",
+    "date": "2026-01-03",
+    "month": "2026-01",
+    "category": "监管政策与地缘",
+    "region": "海外",
+    "summary": "年初 X 用户狂刷「Hey @grok put her in a bikini」引发数百万张未经同意的图像编辑争议，招致英国 Ofcom 正式执法调查、欧盟 DSA 取证令及西班牙等国政府封禁反击。",
+    "matchedCount": 88,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 25,
+    "rawViews": 246033213,
+    "organicViews": 246033213,
+    "promoViews": 0,
+    "peakViews": 43240374,
+    "totalFav": 596221,
+    "totalRt": 36700,
+    "totalBm": 129883,
+    "totalEng": 808530,
+    "bmRatePct": 21.8,
+    "rtRatePct": 6.2,
+    "anchor": {
+      "url": "https://x.com/clashreport/status/2018650388371521787",
+      "author": "clashreport",
+      "views": 43240374,
+      "fav": 75667
+    },
+    "topTweets": [
+      {
+        "id": "2018650388371521787",
+        "url": "https://x.com/clashreport/status/2018650388371521787",
+        "author": "clashreport",
+        "createdAt": "Tue Feb 03 11:38:51 +0000 2026",
+        "views": 43240374,
+        "fav": 75667,
+        "rt": 15854,
+        "bm": 9942
+      },
+      {
+        "id": "2011477238579880207",
+        "url": "https://x.com/LindyTasteful/status/2011477238579880207",
+        "author": "LindyTasteful",
+        "createdAt": "Wed Jan 14 16:35:19 +0000 2026",
+        "views": 23688356,
+        "fav": 22644,
+        "rt": 184,
+        "bm": 5536
+      },
+      {
+        "id": "2007729965425635662",
+        "url": "https://x.com/vrcbiyaareal/status/2007729965425635662",
+        "author": "vrcbiyaareal",
+        "createdAt": "Sun Jan 04 08:25:00 +0000 2026",
+        "views": 16524213,
+        "fav": 34963,
+        "rt": 497,
+        "bm": 11508
+      },
+      {
+        "id": "2021132529781354746",
+        "url": "https://x.com/MattWallace888/status/2021132529781354746",
+        "author": "MattWallace888",
+        "createdAt": "Tue Feb 10 08:02:00 +0000 2026",
+        "views": 15978451,
+        "fav": 43628,
+        "rt": 634,
+        "bm": 21683
+      },
+      {
+        "id": "2007569699245359483",
+        "url": "https://x.com/itsjessamarin/status/2007569699245359483",
+        "author": "itsjessamarin",
+        "createdAt": "Sat Jan 03 21:48:09 +0000 2026",
+        "views": 15133191,
+        "fav": 16256,
+        "rt": 259,
+        "bm": 9802
+      },
+      {
+        "id": "2009156372026544510",
+        "url": "https://x.com/sophieraiin/status/2009156372026544510",
+        "author": "sophieraiin",
+        "createdAt": "Thu Jan 08 06:53:02 +0000 2026",
+        "views": 12797317,
+        "fav": 27185,
+        "rt": 270,
+        "bm": 9701
+      },
+      {
+        "id": "2008840959271018831",
+        "url": "https://x.com/GrahamStephan/status/2008840959271018831",
+        "author": "GrahamStephan",
+        "createdAt": "Wed Jan 07 09:59:41 +0000 2026",
+        "views": 12506438,
+        "fav": 8507,
+        "rt": 81,
+        "bm": 1407
+      },
+      {
+        "id": "2010233864564998619",
+        "url": "https://x.com/XFreeze/status/2010233864564998619",
+        "author": "XFreeze",
+        "createdAt": "Sun Jan 11 06:14:36 +0000 2026",
+        "views": 10516892,
+        "fav": 7041,
+        "rt": 1175,
+        "bm": 216
+      },
+      {
+        "id": "2010757815749484894",
+        "url": "https://x.com/PolitlcsUK/status/2010757815749484894",
+        "author": "PolitlcsUK",
+        "createdAt": "Mon Jan 12 16:56:36 +0000 2026",
+        "views": 10402409,
+        "fav": 32023,
+        "rt": 3392,
+        "bm": 1525
+      },
+      {
+        "id": "2007448271883514017",
+        "url": "https://x.com/alifarhat79/status/2007448271883514017",
+        "author": "alifarhat79",
+        "createdAt": "Sat Jan 03 13:45:39 +0000 2026",
+        "views": 8802800,
+        "fav": 10747,
+        "rt": 142,
+        "bm": 1337
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "id": "jensen_huang_nov_resign_reinstate",
+    "title": "黄仁勋因私人行为调查突然辞任 NVIDIA CEO，11 天后获董事会全票复职",
+    "date": "2026-11-12",
+    "month": "2026-11",
+    "category": "硬件算力与资本",
+    "region": "海外",
+    "summary": "黄仁勋于 11 月 12 日突辞 NVIDIA 总裁与 CEO（CFO Colette Kress 暂代），随后发长文致歉并回应员工与客户呼声，单帖收获 118.4 万点赞创全年最高互动纪录，23 日获董事会全票复职。",
+    "matchedCount": 111,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 25,
+    "rawViews": 243988186,
+    "organicViews": 243988186,
+    "promoViews": 0,
+    "peakViews": 63294923,
+    "totalFav": 3187846,
+    "totalRt": 339740,
+    "totalBm": 263796,
+    "totalEng": 4000744,
+    "bmRatePct": 8.3,
+    "rtRatePct": 10.7,
+    "anchor": {
+      "url": "https://x.com/JensenHuang/status/2122726005219737649",
+      "author": "JensenHuang",
+      "views": 63294923,
+      "fav": 1184084
+    },
+    "topTweets": [
+      {
+        "id": "2122726005219737649",
+        "url": "https://x.com/JensenHuang/status/2122726005219737649",
+        "author": "JensenHuang",
+        "createdAt": "Tue Nov 17 16:18:12 +0000 2026",
+        "views": 63294923,
+        "fav": 1184084,
+        "rt": 122055,
+        "bm": 81502
+      },
+      {
+        "id": "2124865060397019480",
+        "url": "https://x.com/nvidianewsroom/status/2124865060397019480",
+        "author": "nvidianewsroom",
+        "createdAt": "Mon Nov 23 13:58:03 +0000 2026",
+        "views": 37738681,
+        "fav": 366742,
+        "rt": 59988,
+        "bm": 20791
+      },
+      {
+        "id": "2120876571829662014",
+        "url": "https://x.com/nvidianewsroom/status/2120876571829662014",
+        "author": "nvidianewsroom",
+        "createdAt": "Thu Nov 12 13:49:13 +0000 2026",
+        "views": 18409371,
+        "fav": 76206,
+        "rt": 14632,
+        "bm": 7992
+      },
+      {
+        "id": "2124865503445344556",
+        "url": "https://x.com/PopBase/status/2124865503445344556",
+        "author": "PopBase",
+        "createdAt": "Mon Nov 23 13:59:48 +0000 2026",
+        "views": 13254701,
+        "fav": 164242,
+        "rt": 10238,
+        "bm": 6940
+      },
+      {
+        "id": "2121118775210868871",
+        "url": "https://x.com/elonmusk/status/2121118775210868871",
+        "author": "elonmusk",
+        "createdAt": "Fri Nov 13 05:51:39 +0000 2026",
+        "views": 13185914,
+        "fav": 151848,
+        "rt": 13366,
+        "bm": 13274
+      },
+      {
+        "id": "2121052987594281423",
+        "url": "https://x.com/DrClownPhD/status/2121052987594281423",
+        "author": "DrClownPhD",
+        "createdAt": "Fri Nov 13 01:30:14 +0000 2026",
+        "views": 9118429,
+        "fav": 86391,
+        "rt": 10237,
+        "bm": 16907
+      },
+      {
+        "id": "2120677564192538786",
+        "url": "https://x.com/Arminn_Ai/status/2120677564192538786",
+        "author": "Arminn_Ai",
+        "createdAt": "Thu Nov 12 00:38:26 +0000 2026",
+        "views": 9085486,
+        "fav": 90030,
+        "rt": 15849,
+        "bm": 25711
+      },
+      {
+        "id": "2125281126868721809",
+        "url": "https://x.com/theQbanguy/status/2125281126868721809",
+        "author": "theQbanguy",
+        "createdAt": "Tue Nov 24 17:31:21 +0000 2026",
+        "views": 6347178,
+        "fav": 55494,
+        "rt": 5621,
+        "bm": 11004
+      },
+      {
+        "id": "2120878186154139750",
+        "url": "https://x.com/Polymarket/status/2120878186154139750",
+        "author": "Polymarket",
+        "createdAt": "Thu Nov 12 13:55:38 +0000 2026",
+        "views": 6136266,
+        "fav": 8198,
+        "rt": 1033,
+        "bm": 912
+      },
+      {
+        "id": "2122402159165837312",
+        "url": "https://x.com/greghunkins/status/2122402159165837312",
+        "author": "greghunkins",
+        "createdAt": "Mon Nov 16 18:51:21 +0000 2026",
+        "views": 5400423,
+        "fav": 32548,
+        "rt": 3579,
+        "bm": 6900
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "id": "claude_code_ecosystem_leak",
+    "title": "Claude Code 开发者狂飙与 npm 源码意外泄露事件",
+    "date": "2026-03-31",
+    "month": "2026-03",
+    "category": "AI Agent 与编程",
+    "region": "海外",
+    "summary": "Claude Code 以终端 Agent 编程席卷全球开发圈（配合 Remote Control、金融模板与鬼畜「数字鞭子」梗），3 月 31 日更因 npm source map 误配置意外泄露约 51.2 万行源码引发全网围观。",
+    "matchedCount": 161,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 20,
+    "rawViews": 232974911,
+    "organicViews": 232974911,
+    "promoViews": 0,
+    "peakViews": 35932832,
+    "totalFav": 1249488,
+    "totalRt": 118327,
+    "totalBm": 962769,
+    "totalEng": 2401808,
+    "bmRatePct": 77.1,
+    "rtRatePct": 9.5,
+    "anchor": {
+      "url": "https://x.com/shoucccc/status/2038894956459290963",
+      "author": "shoucccc",
+      "views": 35932832,
+      "fav": 47424
+    },
+    "topTweets": [
+      {
+        "id": "2038894956459290963",
+        "url": "https://x.com/shoucccc/status/2038894956459290963",
+        "author": "shoucccc",
+        "createdAt": "Tue Mar 31 08:23:33 +0000 2026",
+        "views": 35932832,
+        "fav": 47424,
+        "rt": 7236,
+        "bm": 40155
+      },
+      {
+        "id": "2041161295169552465",
+        "url": "https://x.com/birdabo/status/2041161295169552465",
+        "author": "birdabo",
+        "createdAt": "Mon Apr 06 14:29:10 +0000 2026",
+        "views": 14936196,
+        "fav": 140717,
+        "rt": 11169,
+        "bm": 22170
+      },
+      {
+        "id": "2051679629488865498",
+        "url": "https://x.com/claudeai/status/2051679629488865498",
+        "author": "claudeai",
+        "createdAt": "Tue May 05 15:05:16 +0000 2026",
+        "views": 13731546,
+        "fav": 33524,
+        "rt": 2729,
+        "bm": 26280
+      },
+      {
+        "id": "2049390786027167985",
+        "url": "https://x.com/sairahul1/status/2049390786027167985",
+        "author": "sairahul1",
+        "createdAt": "Wed Apr 29 07:30:13 +0000 2026",
+        "views": 13310522,
+        "fav": 35079,
+        "rt": 3474,
+        "bm": 89884
+      },
+      {
+        "id": "2026418433911603668",
+        "url": "https://x.com/claudeai/status/2026418433911603668",
+        "author": "claudeai",
+        "createdAt": "Tue Feb 24 22:06:18 +0000 2026",
+        "views": 10170736,
+        "fav": 43807,
+        "rt": 4508,
+        "bm": 16981
+      },
+      {
+        "id": "2017742741636321619",
+        "url": "https://x.com/bcherny/status/2017742741636321619",
+        "author": "bcherny",
+        "createdAt": "Sat Jan 31 23:32:12 +0000 2026",
+        "views": 9265415,
+        "fav": 50169,
+        "rt": 5722,
+        "bm": 101300
+      },
+      {
+        "id": "2101526107128529120",
+        "url": "https://x.com/v0xium/status/2101526107128529120",
+        "author": "v0xium",
+        "createdAt": "Sun Sep 20 04:17:23 +0000 2026",
+        "views": 8551227,
+        "fav": 48869,
+        "rt": 4771,
+        "bm": 14264
+      },
+      {
+        "id": "2057531661785628841",
+        "url": "https://x.com/HedgieMarkets/status/2057531661785628841",
+        "author": "HedgieMarkets",
+        "createdAt": "Thu May 21 18:39:09 +0000 2026",
+        "views": 8377294,
+        "fav": 19487,
+        "rt": 3844,
+        "bm": 11577
+      },
+      {
+        "id": "2007179832300581177",
+        "url": "https://x.com/bcherny/status/2007179832300581177",
+        "author": "bcherny",
+        "createdAt": "Fri Jan 02 19:58:58 +0000 2026",
+        "views": 8263712,
+        "fav": 54127,
+        "rt": 6903,
+        "bm": 102454
+      },
+      {
+        "id": "2085817074816070014",
+        "url": "https://x.com/ClaudeDevs/status/2085817074816070014",
+        "author": "ClaudeDevs",
+        "createdAt": "Fri Aug 07 19:55:17 +0000 2026",
+        "views": 7999177,
+        "fav": 59590,
+        "rt": 4560,
+        "bm": 21471
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "id": "openclaw_personal_agent",
+    "title": "开源本地智能体 OpenClaw（原 Clawdbot/Moltbot）爆火出圈，创始人 Peter Steinberger 加入 OpenAI",
+    "date": "2026-02-15",
+    "month": "2026-02",
+    "category": "AI Agent 与编程",
+    "region": "海外",
+    "summary": "Peter Steinberger 打造的本地自托管智能体从 Clawdbot、Moltbot 一路改名为 OpenClaw 席卷极客圈，马斯克调侃「人们把整个人生交给 OpenClaw root 权限」，2 月创始人获 Sam Altman 招安加入 OpenAI。",
+    "matchedCount": 177,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 25,
+    "rawViews": 222715330,
+    "organicViews": 222715330,
+    "promoViews": 0,
+    "peakViews": 64662051,
+    "totalFav": 887880,
+    "totalRt": 78586,
+    "totalBm": 218175,
+    "totalEng": 1246918,
+    "bmRatePct": 24.6,
+    "rtRatePct": 8.9,
+    "anchor": {
+      "url": "https://x.com/elonmusk/status/2026019344602288166",
+      "author": "elonmusk",
+      "views": 64662051,
+      "fav": 366590
+    },
+    "topTweets": [
+      {
+        "id": "2026019344602288166",
+        "url": "https://x.com/elonmusk/status/2026019344602288166",
+        "author": "elonmusk",
+        "createdAt": "Mon Feb 23 19:40:28 +0000 2026",
+        "views": 64662051,
+        "fav": 366590,
+        "rt": 19777,
+        "bm": 19851
+      },
+      {
+        "id": "2045572706939355483",
+        "url": "https://x.com/elonmusk/status/2045572706939355483",
+        "author": "elonmusk",
+        "createdAt": "Sat Apr 18 18:38:32 +0000 2026",
+        "views": 38995441,
+        "fav": 45390,
+        "rt": 4233,
+        "bm": 13564
+      },
+      {
+        "id": "2023150230905159801",
+        "url": "https://x.com/sama/status/2023150230905159801",
+        "author": "sama",
+        "createdAt": "Sun Feb 15 21:39:38 +0000 2026",
+        "views": 16864838,
+        "fav": 45410,
+        "rt": 4142,
+        "bm": 6495
+      },
+      {
+        "id": "2025774069124399363",
+        "url": "https://x.com/summeryue0/status/2025774069124399363",
+        "author": "summeryue0",
+        "createdAt": "Mon Feb 23 03:25:49 +0000 2026",
+        "views": 10181729,
+        "fav": 17177,
+        "rt": 1626,
+        "bm": 6185
+      },
+      {
+        "id": "2063697162748260627",
+        "url": "https://x.com/steipete/status/2063697162748260627",
+        "author": "steipete",
+        "createdAt": "Sun Jun 07 18:58:39 +0000 2026",
+        "views": 8712312,
+        "fav": 19886,
+        "rt": 1389,
+        "bm": 14267
+      },
+      {
+        "id": "2132883300696105450",
+        "url": "https://x.com/howietl/status/2132883300696105450",
+        "author": "howietl",
+        "createdAt": "Tue Dec 15 16:59:40 +0000 2026",
+        "views": 7146392,
+        "fav": 5331,
+        "rt": 579,
+        "bm": 2475
+      },
+      {
+        "id": "2023154018714100102",
+        "url": "https://x.com/steipete/status/2023154018714100102",
+        "author": "steipete",
+        "createdAt": "Sun Feb 15 21:54:41 +0000 2026",
+        "views": 6771715,
+        "fav": 41586,
+        "rt": 3742,
+        "bm": 6926
+      },
+      {
+        "id": "2036233287115460852",
+        "url": "https://x.com/davidonchainx/status/2036233287115460852",
+        "author": "davidonchainx",
+        "createdAt": "Tue Mar 24 00:07:01 +0000 2026",
+        "views": 5648122,
+        "fav": 33204,
+        "rt": 1546,
+        "bm": 10427
+      },
+      {
+        "id": "2017437392190509069",
+        "url": "https://x.com/Fujin_Metaverse/status/2017437392190509069",
+        "author": "Fujin_Metaverse",
+        "createdAt": "Sat Jan 31 03:18:51 +0000 2026",
+        "views": 4889951,
+        "fav": 18093,
+        "rt": 3820,
+        "bm": 9778
+      },
+      {
+        "id": "2086556207033266539",
+        "url": "https://x.com/MTSlive/status/2086556207033266539",
+        "author": "MTSlive",
+        "createdAt": "Sun Aug 09 20:52:20 +0000 2026",
+        "views": 4368435,
+        "fav": 12426,
+        "rt": 682,
+        "bm": 2253
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "id": "spacex_cursor_60b_acq",
+    "title": "SpaceX 斥资 600 亿美元全股票收购 Cursor（Anysphere）并改名 Grok Build",
+    "date": "2026-06-16",
+    "month": "2026-06",
+    "category": "硬件算力与资本",
+    "region": "海外",
+    "summary": "SpaceX 上市后行使期权以 600 亿美元全股票收购 AI 编程独角兽 Cursor，随后发布联合训练模型 Grok 4.5、代码托管平台 Origin，逼出 OpenAI 断供合作，11 月底 Cursor 正式更名 Grok Build。",
+    "matchedCount": 13,
+    "top30Count": 13,
+    "uniqueAuthorsTop30": 10,
+    "rawViews": 198744139,
+    "organicViews": 198744139,
+    "promoViews": 0,
+    "peakViews": 69336517,
+    "totalFav": 246601,
+    "totalRt": 25782,
+    "totalBm": 54303,
+    "totalEng": 361555,
+    "bmRatePct": 22,
+    "rtRatePct": 10.5,
+    "anchor": {
+      "url": "https://x.com/SpaceXSI/status/2074915721684086811",
+      "author": "SpaceXSI",
+      "views": 69336517,
+      "fav": 26285
+    },
+    "topTweets": [
+      {
+        "id": "2074915721684086811",
+        "url": "https://x.com/SpaceXSI/status/2074915721684086811",
+        "author": "SpaceXSI",
+        "createdAt": "Wed Jul 08 17:57:12 +0000 2026",
+        "views": 69336517,
+        "fav": 26285,
+        "rt": 3394,
+        "bm": 3664
+      },
+      {
+        "id": "2089399057659596847",
+        "url": "https://x.com/build/status/2089399057659596847",
+        "author": "build",
+        "createdAt": "Mon Aug 17 17:08:49 +0000 2026",
+        "views": 26342913,
+        "fav": 25214,
+        "rt": 2328,
+        "bm": 6814
+      },
+      {
+        "id": "2066873915717136548",
+        "url": "https://x.com/SpaceX/status/2066873915717136548",
+        "author": "SpaceX",
+        "createdAt": "Tue Jun 16 13:21:56 +0000 2026",
+        "views": 26159451,
+        "fav": 35804,
+        "rt": 4026,
+        "bm": 2627
+      },
+      {
+        "id": "2046713419978453374",
+        "url": "https://x.com/SpaceX/status/2046713419978453374",
+        "author": "SpaceX",
+        "createdAt": "Tue Apr 21 22:11:20 +0000 2026",
+        "views": 23608344,
+        "fav": 38941,
+        "rt": 4466,
+        "bm": 4538
+      },
+      {
+        "id": "2109783335296008414",
+        "url": "https://x.com/SpaceXSI/status/2109783335296008414",
+        "author": "SpaceXSI",
+        "createdAt": "Mon Oct 12 23:08:39 +0000 2026",
+        "views": 20852552,
+        "fav": 17615,
+        "rt": 1919,
+        "bm": 3895
+      },
+      {
+        "id": "2093515564786540695",
+        "url": "https://x.com/OpenAI/status/2093515564786540695",
+        "author": "OpenAI",
+        "createdAt": "Sat Aug 29 01:46:20 +0000 2026",
+        "views": 16026864,
+        "fav": 22116,
+        "rt": 2283,
+        "bm": 4238
+      },
+      {
+        "id": "2127470300136964424",
+        "url": "https://x.com/build/status/2127470300136964424",
+        "author": "build",
+        "createdAt": "Mon Nov 30 18:30:20 +0000 2026",
+        "views": 13060878,
+        "fav": 38625,
+        "rt": 3586,
+        "bm": 6622
+      },
+      {
+        "id": "2095166860740174273",
+        "url": "https://x.com/mihail_eric/status/2095166860740174273",
+        "author": "mihail_eric",
+        "createdAt": "Wed Sep 02 15:08:00 +0000 2026",
+        "views": 1565491,
+        "fav": 10599,
+        "rt": 1578,
+        "bm": 15431
+      },
+      {
+        "id": "2085398393179005223",
+        "url": "https://x.com/vercel/status/2085398393179005223",
+        "author": "vercel",
+        "createdAt": "Thu Aug 06 16:11:36 +0000 2026",
+        "views": 800214,
+        "fav": 1756,
+        "rt": 168,
+        "bm": 1049
+      },
+      {
+        "id": "2066928345246470204",
+        "url": "https://x.com/swyx/status/2066928345246470204",
+        "author": "swyx",
+        "createdAt": "Tue Jun 16 16:58:13 +0000 2026",
+        "views": 428841,
+        "fav": 2605,
+        "rt": 136,
+        "bm": 658
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "id": "fable5_export_control_jun",
+    "title": "美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网两周",
+    "date": "2026-06-13",
+    "month": "2026-06",
+    "category": "监管政策与地缘",
+    "region": "海外",
+    "summary": "因安全漏洞与越狱风险引发国安担忧，美国商务部下达 EAR 紧急出口管制禁止任何外籍人士（含员工）接触 Fable 5 与 Mythos 5，迫使 Anthropic 全球停服该系列两周直至 6 月 30 日解禁。",
+    "matchedCount": 30,
+    "top30Count": 30,
+    "uniqueAuthorsTop30": 25,
+    "rawViews": 191716422,
+    "organicViews": 191716422,
+    "promoViews": 0,
+    "peakViews": 93605430,
+    "totalFav": 385226,
+    "totalRt": 61859,
+    "totalBm": 68064,
+    "totalEng": 605970,
+    "bmRatePct": 17.7,
+    "rtRatePct": 16.1,
+    "anchor": {
+      "url": "https://x.com/AnthropicAI/status/2065597531644743999",
+      "author": "AnthropicAI",
+      "views": 93605430,
+      "fav": 86252
+    },
+    "topTweets": [
+      {
+        "id": "2065597531644743999",
+        "url": "https://x.com/AnthropicAI/status/2065597531644743999",
+        "author": "AnthropicAI",
+        "createdAt": "Sat Jun 13 00:50:03 +0000 2026",
+        "views": 93605430,
+        "fav": 86252,
+        "rt": 24891,
+        "bm": 22817
+      },
+      {
+        "id": "2078302415804379218",
+        "url": "https://x.com/claudeai/status/2078302415804379218",
+        "author": "claudeai",
+        "createdAt": "Sat Jul 18 02:14:43 +0000 2026",
+        "views": 29129073,
+        "fav": 52896,
+        "rt": 6122,
+        "bm": 7196
+      },
+      {
+        "id": "2076351399999557669",
+        "url": "https://x.com/claudeai/status/2076351399999557669",
+        "author": "claudeai",
+        "createdAt": "Sun Jul 12 17:02:05 +0000 2026",
+        "views": 28267096,
+        "fav": 72561,
+        "rt": 7061,
+        "bm": 5643
+      },
+      {
+        "id": "2072163884430229756",
+        "url": "https://x.com/AnthropicAI/status/2072163884430229756",
+        "author": "AnthropicAI",
+        "createdAt": "Wed Jul 01 03:42:23 +0000 2026",
+        "views": 15759888,
+        "fav": 42532,
+        "rt": 6341,
+        "bm": 4863
+      },
+      {
+        "id": "2072106151890809341",
+        "url": "https://x.com/AnthropicAI/status/2072106151890809341",
+        "author": "AnthropicAI",
+        "createdAt": "Tue Jun 30 23:52:59 +0000 2026",
+        "views": 15223955,
+        "fav": 83235,
+        "rt": 12541,
+        "bm": 7174
+      },
+      {
+        "id": "2065816283476824126",
+        "url": "https://x.com/theonejvo/status/2065816283476824126",
+        "author": "theonejvo",
+        "createdAt": "Sat Jun 13 15:19:17 +0000 2026",
+        "views": 2742525,
+        "fav": 3614,
+        "rt": 231,
+        "bm": 5934
+      },
+      {
+        "id": "2065702754434064851",
+        "url": "https://x.com/IntCyberDigest/status/2065702754434064851",
+        "author": "IntCyberDigest",
+        "createdAt": "Sat Jun 13 07:48:10 +0000 2026",
+        "views": 2717804,
+        "fav": 6969,
+        "rt": 1052,
+        "bm": 2208
+      },
+      {
+        "id": "2066126669073510904",
+        "url": "https://x.com/bridgemindai/status/2066126669073510904",
+        "author": "bridgemindai",
+        "createdAt": "Sun Jun 14 11:52:39 +0000 2026",
+        "views": 867342,
+        "fav": 6671,
+        "rt": 725,
+        "bm": 3144
+      },
+      {
+        "id": "2066163966850552051",
+        "url": "https://x.com/KobeissiLetter/status/2066163966850552051",
+        "author": "KobeissiLetter",
+        "createdAt": "Sun Jun 14 14:20:51 +0000 2026",
+        "views": 520192,
+        "fav": 4606,
+        "rt": 290,
+        "bm": 446
+      },
+      {
+        "id": "2066156999931519286",
+        "url": "https://x.com/VaibhavSisinty/status/2066156999931519286",
+        "author": "VaibhavSisinty",
+        "createdAt": "Sun Jun 14 13:53:10 +0000 2026",
+        "views": 395139,
+        "fav": 2052,
+        "rt": 231,
+        "bm": 1053
+      }
+    ]
+  }
+]

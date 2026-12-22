@@ -1,0 +1,322 @@
+[
+  {
+    "label": "gpt6_astra_openai",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://openai.com/index/gpt-6-astra/",
+    "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+    "bytes": 2736156
+  },
+  {
+    "label": "gpt6_astra_openai2",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://openai.com/index/gpt-6-astra-next-generation-work/",
+    "title": "GPT-6 Astra: The next generation in intelligence for work | OpenAI",
+    "bytes": 661903
+  },
+  {
+    "label": "gpt6_astra_wiki",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://en.wikipedia.org/wiki/GPT-6",
+    "title": "GPT-6 - Wikipedia",
+    "bytes": 166727
+  },
+  {
+    "label": "claude_leak_thepaper",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.thepaper.cn/newsDetail_forward_32869274",
+    "title": "Claude Code源码泄露7小时：8大新功能/26个隐藏指令/6级安全架构，全被扒光了_澎湃号·湃客_澎湃新闻-The Paper",
+    "bytes": 49241
+  },
+  {
+    "label": "claude_leak_36kr",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://m.36kr.com/p/3746770616627968",
+    "title": "",
+    "bytes": 25258
+  },
+  {
+    "label": "claude_leak_tencent",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://cloud.tencent.com/developer/article/2648895",
+    "title": "Claude Code源码遭泄露，全网疯传！-腾讯云开发者社区-腾讯云",
+    "bytes": 55809
+  },
+  {
+    "label": "claude_leak_devto",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://dev.to/varshithvhegde/the-great-claude-code-leak-of-2026-accident-incompetence-or-the-best-pr-stunt-in-ai-history-3igm",
+    "title": "The Great Claude Code Leak of 2026: Accident, Incompetence, or the Best PR Stunt in AI History? - DEV Community",
+    "bytes": 440473
+  },
+  {
+    "label": "fable5_anthropic",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.anthropic.com/news/redeploying-fable-5",
+    "title": "Redeploying Claude Fable 5 \\ Anthropic",
+    "bytes": 199147
+  },
+  {
+    "label": "fable5_csa",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-model-export-controls-enterprise-govern/",
+    "title": "Fable 5 Suspension: Enterprise AI Under Export Controls &#8211; Lab Space",
+    "bytes": 116801
+  },
+  {
+    "label": "fable5_vb",
+    "status": 429,
+    "ok": false,
+    "finalUrl": "https://venturebeat.com/technology/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it",
+    "title": "Vercel Security Checkpoint",
+    "bytes": 21237
+  },
+  {
+    "label": "jensen_wiki",
+    "status": 429,
+    "ok": false,
+    "finalUrl": "https://zh.wikipedia.org/zh-cn/2026%E5%B9%B4%E9%BB%84%E4%BB%81%E5%8B%8B%E8%BE%9E%E8%81%8C%E5%8F%8A%E5%A4%8D%E8%81%8C%E4%BA%8B%E4%BB%B6",
+    "title": "Wikimedia Error",
+    "bytes": 3713
+  },
+  {
+    "label": "jensen_10jqka",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://news.10jqka.com.cn/20261124/c682125671.shtml",
+    "title": "黄仁勋离职和复职之间，隔着一万亿美元的市值",
+    "bytes": 99580
+  },
+  {
+    "label": "jensen_cfi",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.cfi.net.cn/p20261219000042.html",
+    "title": "黄仁勋辞职仅一天 英伟达董事会迅即决定复职- CFi.CN 中财网",
+    "bytes": 4362
+  },
+  {
+    "label": "jensen_techhacker",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://thetechhacker.com/news/nvidia-reinstates-jensen-huang-ceo/",
+    "title": "Just a moment...",
+    "bytes": 5472
+  },
+  {
+    "label": "spacex_cursor_cbs",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.cbsnews.com/news/spacex-cursor-60-billion-ai-acquisition/",
+    "title": "SpaceX to buy AI coding assistant Cursor for $60 billion - CBS News",
+    "bytes": 643976
+  },
+  {
+    "label": "spacex_cursor_mlq",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://mlq.ai/news/spacex-acquires-ai-coding-startup-cursor-for-60-billion-in-all-stock-deal/",
+    "title": "Attention Required! | Cloudflare",
+    "bytes": 5655
+  },
+  {
+    "label": "spacex_cursor_tmtpost",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.tmtpost.com/8166048.html",
+    "title": "Edge AI Daily 早报（10月13日）-钛媒体官方网站",
+    "bytes": 148592
+  },
+  {
+    "label": "openclaw_wiki",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://en.wikipedia.org/wiki/OpenClaw",
+    "title": "OpenClaw - Wikipedia",
+    "bytes": 247574
+  },
+  {
+    "label": "openclaw_kdnuggets",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.kdnuggets.com/openclaw-explained-the-free-ai-agent-tool-going-viral-already-in-2026",
+    "title": "OpenClaw Explained: The Free AI Agent Tool Going Viral Already in 2026 - KDnuggets",
+    "bytes": 294589
+  },
+  {
+    "label": "hilbert_noahpinion",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.noahpinion.blog/p/two-missing-pieces-in-the-ai-safety",
+    "title": "Two missing pieces in the AI safety discussion",
+    "bytes": 347035
+  },
+  {
+    "label": "hilbert_ouestfrance",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/il-faut-ralentir-le-developpement-de-lia-ce-chercheur-de-google-deepmind-demissionne-et-alerte-sur-les-risques-du-secteur-a92f3410-fb94-11f1-a606-fb5dc38b9a4b",
+    "title": "Ouest-France : toute l'actualité en direct, l'info en continu en France, dans les régions et dans le monde",
+    "bytes": 15316
+  },
+  {
+    "label": "grok_nudify_time",
+    "status": 406,
+    "ok": false,
+    "finalUrl": "https://time.com/7379272/spain-x-elon-musk-grok-ai-meta-tiktok-investigation-sexualized-deepfakes-children/",
+    "title": "",
+    "bytes": 0
+  },
+  {
+    "label": "grok_nudify_simmons",
+    "status": 404,
+    "ok": false,
+    "finalUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Wt-Tn6IpMeWMXQKzG37fgr-jHPxIYFCFrhAjaSoyO6VMAXlVLL16AjQTjyoXdGTiHq9YBdqy7-Rv9s2FjbTD4GTijJ5cPP4QA82VdmWmScdoQqq-TrwbnGL4k1_GonN_KwlC0sryDBSyT8K26jR5sTEQr3uSuxsqsZKgSCbs3EQ8AN_P-M3M8X_tVjLY8BIqf0eO8BnUm2gmUvMyte_RIuLW0cGekutvb2EN8Z5X9RIr0IY=",
+    "title": "Error 404 (Not Found)!!1",
+    "bytes": 1828
+  },
+  {
+    "label": "grok_imagine_grokipedia",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://grokipedia.com/page/xAI_Acceptable_Use_Policy",
+    "title": "xAI Acceptable Use Policy — Grokipedia",
+    "bytes": 198484
+  },
+  {
+    "label": "navier_guardian",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://www.theguardian.com/science/2026/sep/08/openai-claims-to-have-solved-maths-problem-that-stumped-humans-for-decades",
+    "title": "",
+    "bytes": 9
+  },
+  {
+    "label": "riemann_chinadaily",
+    "status": 404,
+    "ok": false,
+    "finalUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMd-vySimoXTMSGzTRBze8Ga4OGB0U31c-JIPjgIUl-nRaYMYOxZ9kcmevMRPRGm06nYJ2CAu3zmIVr0P843Tvk_7oPdJPQ-pwcAXnEyLD4JPbFz7y6inhBDXfiw9x8ipdjlCrB9dEOm_4jPS7j4HDdrsp4IGizZxbONN4TGPl7VFv3ShM3g==",
+    "title": "Error 404 (Not Found)!!1",
+    "bytes": 1768
+  },
+  {
+    "label": "riemann_news_cn",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/c.html",
+    "title": "Science names AI's revolution in math 2026 Breakthrough of the Year-Xinhua",
+    "bytes": 8028
+  },
+  {
+    "label": "sora_digen",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://resource.digen.ai/sora-2-openai-shutdown-guide-2026/",
+    "title": "Sora 2 Alternatives 2026: Tested Options",
+    "bytes": 35642
+  },
+  {
+    "label": "deepseek_v4_official",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://deepseek.ai/deepseek-v4",
+    "title": "DeepSeek V4 Explained: V4-Pro, V4-Flash &amp; V4.1 (Specs, Benchmarks, Prices)",
+    "bytes": 58171
+  },
+  {
+    "label": "deepseek_v4_semianalysis",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://inferencex.semianalysis.com/model/deepseek-v4",
+    "title": "DeepSeek V4 Pro — Architecture, Evals &amp; Inference Performance | InferenceX",
+    "bytes": 158315
+  },
+  {
+    "label": "anthropic_ipo_danelfin",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://danelfin.com/ipo/anthropic",
+    "title": "Just a moment...",
+    "bytes": 5334
+  },
+  {
+    "label": "openclaw_36kr_1",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://m.36kr.com/p/3730583467688197",
+    "title": "",
+    "bytes": 25258
+  },
+  {
+    "label": "openclaw_36kr_2",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://m.36kr.com/p/3734311607336966",
+    "title": "",
+    "bytes": 25258
+  },
+  {
+    "label": "openclaw_fortune",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://fortune.com/2026/02/15/openai-openclaw-ai-agent-developer-peter-steinberg-moltbot-clawdbot-moltbook/",
+    "title": "OpenAI hires OpenClaw AI agent developer Peter Steinberg | Fortune",
+    "bytes": 444505
+  },
+  {
+    "label": "openclaw_sa",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://siliconangle.com/2026/02/15/openai-hires-openclaw-founder-peter-steinberger-push-toward-autonomous-agents/",
+    "title": "OpenAI hires OpenClaw founder Peter Steinberger in push toward autonomous agents",
+    "bytes": 174972
+  },
+  {
+    "label": "cursor_36kr",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://m.36kr.com/p/4020761977262211",
+    "title": "",
+    "bytes": 25258
+  },
+  {
+    "label": "astra_guokr",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.guokr.com/article/470120/",
+    "title": "美国AI集体崩溃；OpenAI发布GPT-6 Astra旗舰模型；海信发布AI伴侣套系| 果壳 科技有意思",
+    "bytes": 56509
+  },
+  {
+    "label": "astra_36kr",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.36kr.com/p/4115914283910916",
+    "title": "",
+    "bytes": 25258
+  },
+  {
+    "label": "astra_163",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.163.com/dy/article/LE6ESQRK0514R9P4.html?clickfrom=w_tech",
+    "title": "解读｜原生音视频理解能力“令人震撼”，GPT-6.3 Astra让模型首次学会主动看、主动听|于超|编程|工作流|智能体|新模型_网易订阅",
+    "bytes": 177810
+  },
+  {
+    "label": "grok_xai_news",
+    "status": 403,
+    "ok": false,
+    "finalUrl": "https://x.ai/news",
+    "title": "Attention Required! | Cloudflare",
+    "bytes": 5679
+  }
+]

@@ -1,0 +1,55 @@
+你是一位极其挑剔的 2026 年全球 AI 行业情报红队审计专家。我已从 X（Twitter）2026-01-01 至 2026-12-21 期间采得 4,400+ 条高赞去重推文并初步整理出以下 37 个候选事件池（按随机/字母序打乱展示，未标明名次）。
+
+你的唯一任务是执行「防漏网之鱼」红队拷问：
+1. 在 2026 年 X 平台上讨论度与 Views 爆炸的 AI 事件中，这份 37 个事件的候选池**漏掉了谁**？请从以下 8 个维度逐一排查：
+   - 闭源/开源大模型重大发布（OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Qwen, Kimi, Zhipu, MiniMax, Mistral, Amazon 等）
+   - AI Agent / Coding / 消费级爆款应用破圈
+   - AI 视频 / 图像 / 音频 / 世界模型 / 具身智能机器人大秀（Sora, Veo, Kling, Seedance, Grok Imagine, Unitree, Figure, Optimus 等）
+   - 超级融资 / IPO / 收购 / 高管离职跳槽 / 董事会与法庭大戏 / 版权诉讼
+   - AI 芯片 / 算力 / 能源核电 / 财报 / 股市闪崩
+   - 安全越狱 / 事故 / 监管法案 / 政府政策 / 地缘禁令
+   - 科学突破 / 数学竞赛 / Nature & Science 重磅论文
+   - 社会文化出圈梗 / 明星或总统级转发 AI 内容（X 上 Views 极高但常被纯技术榜单漏掉的事件！）
+2. 这 37 个事件里，有没有哪几个其实属于**同一件事被拆碎了**，或者**明显是纯广告买量虚高 / 非单个明确事件的大杂烩桶**，或者**哪几个重要子事件被合并掩盖了**？
+3. 针对你怀疑漏掉的每一个事件，请给出**精确的 X 搜索关键词、相关当事方 X 账号句柄（handle）与大致发生月份**，以便我用 公开只读数据接口 实测拉取推文与浏览量验证。
+
+候选事件池（37 项，未排序）：
+- AI 训练版权与「买古籍拆书扫描」争议：Anthropic 天价和解与出版界反弹
+- AI 落地翻车名场面：顾问揭客户单月误烧 5 亿美元 API 账单、福特重新返聘 300 名人类工程师
+- Amazon 贝佐斯发布 1.1 万亿参数开源 MoE 大模型 Ergo
+- Anthropic 秘密递表并在纳斯达克上市（$ANT）
+- Anthropic 核心预训练研究员公开辞职潮（@hilbertspaess / @EvanHub）& 巨头集体呼吁「踩刹车」
+- Anthropic 拒绝五角大楼「无限制军用」诉求遭特朗普政府封杀，法院颁布禁令叫停
+- Claude 桌面操控（Computer Use / Cowork）、Claude Design 与 Claude Code 生产力狂飙
+- DeepSeek V4 开源冲击波与 Anthropic「工业级蒸馏攻击」指控交锋
+- Google 发布 Gemini 4 Neon / Hydrogen、Google Maps 十年最大 AI 升级与 Project Genie
+- Grok 4.5/4.7 与 Grok Bot（AI 数字员工 / 金融托管 / 语音客服）多模态生态扩张
+- Manus AI 通用云端 Agent 讨论与行业波澜
+- Matt Shumer 万字爆文《Something Big Is Happening》引爆全网 AI 焦虑大辩论
+- NVIDIA 推出 Vera CPU 架构并发布超千亿美元单季财报，黄仁勋领衔开源模型公开信
+- OpenAI 发布 GPT-6 Astra 与全能桌面智能体体系（含 dots / Skydive）
+- OpenAI 推出 GPT-5.6 Sol、ChatGPT Work 与降价潮
+- OpenAI 宣布关停独立 Sora 视频 App（日烧百万美元算力与版权困局落幕）
+- OpenAI 宣称用万级并发 AI 智能体攻克千禧年难题「纳维-斯托克斯方程」引发学界激辩
+- OpenAI 自曝办公室内发现精密隐藏窃听/录音设备
+- Perplexity 推出全能本地智能体 Perplexity Computer 与 Personal Computer
+- SpaceX 与 xAI 正式合并，上市后 600 亿美元全股票收购 Cursor 并改名 Grok Build
+- xAI Grok Imagine 视频生成上线与「R级电影级自由度」全网刷屏
+- xAI 完成超大规模融资并启动重组、同时推出 Macrohard（Digital Optimus）计划
+- 八大科技巨头（OpenAI/Anthropic/Google/Apple/微软等）罕见联合发声紧急推进后量子密码迁移
+- 字节跳动 Seedance 2.0/2.5 视频大模型出海破圈
+- 开源个人智能体 OpenClaw（原 Clawdbot/Moltbot）爆火出圈，全球极客交出电脑 Root 权限
+- 微软 CEO Satya Nadella X 长文《没有生态系统的前沿模型无法稳定》
+- 教皇利奥十四世罕见发声警示 AI 艺术界限 & 纽约公立学校 AI 禁令
+- 月之暗面开源 Kimi K3 与技术报告
+- 知名开源组件 litellm 遭 PyPI 供应链投毒攻击
+- 美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网两周
+- 阿里通义千问 Qwen 3.5 与 Qwen-Image 2.0 密集开源
+- 马斯克诉 OpenAI 公益背叛案持续发酵，承诺胜诉赔款全额捐作慈善
+- 黄仁勋开博、因私人调查辞任 NVIDIA CEO 11 天后获董事会全票复职
+- 中国开源与多模态多点开花：智谱 GLM-5、MiniMax M2.5 与快手可灵 Kling 3.0
+- 具身机器人全网鬼畜与事故名场面：俄门店机器人反击顾客、宇树春晚/功夫升级与踹童争议
+- Anthropic 研究员宣布借助 AI 产出 1700 万行 Lean 形式化「黎曼猜想」证明
+- 垂直与科研创新浪潮：Sakana Fugu 多智能体系统、Claude 发现噬菌体新酶 & Midjourney Medical
+
+请直接输出结构化的红队质疑清单与验证关键词，不需要修改任何文件。
