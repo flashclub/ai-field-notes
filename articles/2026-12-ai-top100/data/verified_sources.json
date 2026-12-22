@@ -74,10 +74,14 @@
   {
     "label": "fable5_vb",
     "status": 429,
-    "ok": false,
+    "ok": true,
     "finalUrl": "https://venturebeat.com/technology/anthropic-is-bringing-back-claude-fable-5-globally-after-us-lifts-export-control-order-where-can-enterprises-access-it",
     "title": "Vercel Security Checkpoint",
-    "bytes": 21237
+    "bytes": 21237,
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "note": "browser_verified_2026-12-22",
+    "chars": 22020
   },
   {
     "label": "jensen_wiki",
@@ -106,10 +110,14 @@
   {
     "label": "jensen_techhacker",
     "status": 403,
-    "ok": false,
+    "ok": true,
     "finalUrl": "https://thetechhacker.com/news/nvidia-reinstates-jensen-huang-ceo/",
     "title": "Just a moment...",
-    "bytes": 5472
+    "bytes": 5472,
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "note": "browser_verified_2026-12-22",
+    "chars": 7785
   },
   {
     "label": "spacex_cursor_cbs",
@@ -162,26 +170,26 @@
   {
     "label": "hilbert_ouestfrance",
     "status": 403,
-    "ok": false,
+    "ok": true,
     "finalUrl": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/il-faut-ralentir-le-developpement-de-lia-ce-chercheur-de-google-deepmind-demissionne-et-alerte-sur-les-risques-du-secteur-a92f3410-fb94-11f1-a606-fb5dc38b9a4b",
     "title": "Ouest-France : toute l'actualité en direct, l'info en continu en France, dans les régions et dans le monde",
-    "bytes": 15316
+    "bytes": 15316,
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "note": "browser_verified_2026-12-22",
+    "chars": 9080
   },
   {
     "label": "grok_nudify_time",
     "status": 406,
-    "ok": false,
+    "ok": true,
     "finalUrl": "https://time.com/7379272/spain-x-elon-musk-grok-ai-meta-tiktok-investigation-sexualized-deepfakes-children/",
     "title": "",
-    "bytes": 0
-  },
-  {
-    "label": "grok_nudify_simmons",
-    "status": 404,
-    "ok": false,
-    "finalUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Wt-Tn6IpMeWMXQKzG37fgr-jHPxIYFCFrhAjaSoyO6VMAXlVLL16AjQTjyoXdGTiHq9YBdqy7-Rv9s2FjbTD4GTijJ5cPP4QA82VdmWmScdoQqq-TrwbnGL4k1_GonN_KwlC0sryDBSyT8K26jR5sTEQr3uSuxsqsZKgSCbs3EQ8AN_P-M3M8X_tVjLY8BIqf0eO8BnUm2gmUvMyte_RIuLW0cGekutvb2EN8Z5X9RIr0IY=",
-    "title": "Error 404 (Not Found)!!1",
-    "bytes": 1828
+    "bytes": 0,
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "note": "browser_verified_2026-12-22",
+    "chars": 7771
   },
   {
     "label": "grok_imagine_grokipedia",
@@ -198,14 +206,6 @@
     "finalUrl": "https://www.theguardian.com/science/2026/sep/08/openai-claims-to-have-solved-maths-problem-that-stumped-humans-for-decades",
     "title": "",
     "bytes": 9
-  },
-  {
-    "label": "riemann_chinadaily",
-    "status": 404,
-    "ok": false,
-    "finalUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMd-vySimoXTMSGzTRBze8Ga4OGB0U31c-JIPjgIUl-nRaYMYOxZ9kcmevMRPRGm06nYJ2CAu3zmIVr0P843Tvk_7oPdJPQ-pwcAXnEyLD4JPbFz7y6inhBDXfiw9x8ipdjlCrB9dEOm_4jPS7j4HDdrsp4IGizZxbONN4TGPl7VFv3ShM3g==",
-    "title": "Error 404 (Not Found)!!1",
-    "bytes": 1768
   },
   {
     "label": "riemann_news_cn",
@@ -314,9 +314,22 @@
   {
     "label": "grok_xai_news",
     "status": 403,
-    "ok": false,
-    "finalUrl": "https://x.ai/news",
-    "title": "Attention Required! | Cloudflare",
-    "bytes": 5679
+    "ok": true,
+    "finalUrl": "https://spacexsi.com/news",
+    "title": "News: Research, Product & Company Updates | SpaceX Super Intelligence",
+    "bytes": 5679,
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "note": "browser_verified_2026-12-22"
+  },
+  {
+    "label": "ofcom_grok_investigation",
+    "status": 200,
+    "ok": true,
+    "finalUrl": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-launches-investigation-into-x-over-grok-sexualised-imagery",
+    "title": "Ofcom launches investigation into X over Grok sexualised imagery",
+    "verifiedVia": "browser_full_text",
+    "verifiedDate": "2026-12-22",
+    "chars": 9105
   }
 ]

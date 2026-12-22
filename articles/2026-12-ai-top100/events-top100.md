@@ -1,14 +1,14 @@
 # 2026 年全球 AI Top 100 高流量事件完整索引手册（#1–#100）
 
-> **配套说明**：本手册为公众号长文《2026 年全球 AI 流量最大的 10 大事件（#10 → #1）》的读者专属完整榜单包，严格基于 2026-01-01 至 2026-12-21 期间 X（Twitter）全量采集的 **5,269 条去重高互动 AI 推文** 清洗排重生成（含正篇 Top 10 速览 + **#11–#100 共 90 桩延伸事件完整明细，合计严格 100 桩**）。每条均附真实 X 代表推文链接、实测 Views、总互动量与核实状态（零编造 URL、零凭空数字）。配套可筛选 100 行表格见同目录 [events-top100.csv](./events-top100.csv)。
+> **配套说明**：本手册为《2026 年，全世界在 X 上吵得最凶的 10 件 AI 大事》的开源完整榜单包，基于 2026-01-01 至 2026-12-21 期间 X（Twitter）公开可检索的 **5,269 条去重高互动 AI 推文** 清洗排重生成（含正篇 Top 10 速览 + **#11–#100 共 90 桩延伸事件完整明细，合计严格 100 桩**）。每条均附真实 X 代表推文链接、实测 Views、总互动量与核实状态。配套可筛选 100 行表格见同目录 [events-top100.csv](./events-top100.csv)。
 
 ---
 
 ## 一、全库概览（#1–#100 共 100 条）
 
 - **时间跨度**：2026 年 1 月 – 2026 年 12 月 21 日（北京时间）
-- **流量门槛**：#1 xAI Grok Imagine（**548.7M** 自然聚合 Views）至 #100 @claudeai Claude Fable 5.2 / Mythos 5.2（**21.53M** 单帖实测 Views）
-- **Top 10 快速回顾**：#1 Grok Imagine (548.7M)、#2 Grok Bot (506.8M 自然/865.6M 含疑似推广)、#3 Anthropic 辞职潮与踩刹车 (438.0M)、#4 GPT-6 Astra (378.5M)、#5 Grok「一键比基尼」监管风暴 (246.0M)、#6 黄仁勋辞职 11 天复职 (244.0M)、#7 Claude Code 破圈与泄露 (233.0M)、#8 OpenClaw 开源爆火 (222.7M)、#9 SpaceX 600 亿收购 Cursor (198.7M)、#10 Claude Fable 5 出口管制断网 (191.7M)。
+- **流量范围**：#1 xAI Grok Imagine（**548.70M** 自然聚合 Views）至 #100 @claudeai Claude Fable 5.2 / Mythos 5.2（**21.53M** 单帖实测 Views）
+- **Top 10 快速回顾**：#1 Grok Imagine (548.7M)、#2 Grok Bot (506.8M 自然 / 865.6M 含疑似推广)、#3 Anthropic 辞职潮与踩刹车 (438.0M)、#4 GPT-6 Astra (378.5M)、#5 Grok「一键比基尼」监管风暴 (246.0M)、#6 黄仁勋辞职 11 天复职 (244.0M)、#7 Claude Code 破圈与泄露 (233.0M)、#8 OpenClaw 开源爆火 (222.7M)、#9 SpaceX 600 亿收购 Cursor (198.7M)、#10 Claude Fable 5 出口管制断网 (191.7M)。
 
 ### 赛道分布（#1–#100）
 
@@ -30,16 +30,16 @@
 
 | 排名 | 日期 | 赛道 | 地区 | 事件标题 | 核心主体 | 实测 Views | 总互动 | X 代表原帖 | 核实状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- | :--- |
-| #1 | 2026-03-12 | 多模态视频 | 海外 | xAI Grok Imagine 视频生成上线与「R级电影级自由度」全网刷屏 |  | 548.70M | 1,567,192 | [原帖](https://x.com/elonmusk/status/2031989543529038103) | 已核实(X接口实测) |
-| #2 | 2026-08-11 | AI Agent 与编程 | 海外 | xAI / SpaceXSI 推出 Grok Bot（AI 数字员工 / 金融托管 / 语音客服）生态扩张 |  | 506.75M | 1,173,862 | [原帖](https://x.com/SpaceXSI/status/2051438210065322244) | 已核实(X接口实测) |
-| #3 | 2026-09-09 | 安全与伦理 | 海外 | Anthropic 核心研究员公开辞职潮（@hilbertspaess / @EvanHub）与巨头集体「踩刹车」 |  | 438.00M | 2,366,879 | [原帖](https://x.com/hilbertspaess/status/2097476196791709843) | 已核实(X接口实测) |
-| #4 | 2026-09-03 | 前沿模型与智能体 | 海外 | OpenAI 发布 GPT-6 Astra 旗舰模型与全能桌面智能体体系（含 dots） |  | 378.53M | 1,686,051 | [原帖](https://x.com/OpenAI/status/2095595741528125780) | 已核实(X接口实测) |
-| #5 | 2026-01-03 | 监管政策与地缘 | 海外 | Grok「一键比基尼/脱衣」病毒梗引爆全球监管风暴（英 Ofcom 调查与西班牙/欧盟重拳限制） |  | 246.03M | 808,530 | [原帖](https://x.com/clashreport/status/2018650388371521787) | 已核实(X接口实测) |
-| #6 | 2026-11-12 | 硬件算力与资本 | 海外 | 黄仁勋因私人行为调查突然辞任 NVIDIA CEO，11 天后获董事会全票复职 |  | 243.99M | 4,000,744 | [原帖](https://x.com/JensenHuang/status/2122726005219737649) | 已核实(X接口实测) |
-| #7 | 2026-03-31 | AI Agent 与编程 | 海外 | Claude Code 开发者狂飙与 npm 源码意外泄露事件 |  | 232.97M | 2,401,808 | [原帖](https://x.com/shoucccc/status/2038894956459290963) | 已核实(X接口实测) |
-| #8 | 2026-02-15 | AI Agent 与编程 | 海外 | 开源本地智能体 OpenClaw（原 Clawdbot/Moltbot）爆火出圈，创始人 Peter Steinberger 加入 OpenAI |  | 222.72M | 1,246,918 | [原帖](https://x.com/elonmusk/status/2026019344602288166) | 已核实(X接口实测) |
-| #9 | 2026-06-16 | 硬件算力与资本 | 海外 | SpaceX 斥资 600 亿美元全股票收购 Cursor（Anysphere）并改名 Grok Build |  | 198.74M | 361,555 | [原帖](https://x.com/SpaceXSI/status/2074915721684086811) | 已核实(X接口实测) |
-| #10 | 2026-06-13 | 监管政策与地缘 | 海外 | 美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网两周 |  | 191.72M | 605,970 | [原帖](https://x.com/AnthropicAI/status/2065597531644743999) | 已核实(X接口实测) |
+| #1 | 2026-03-12 | 多模态视频 | 海外 | xAI Grok Imagine 视频生成上线与「R级电影级自由度」全网刷屏 | @elonmusk | 548.70M | 1,567,192 | [原帖](https://x.com/elonmusk/status/2031989543529038103) | 已核实(X接口实测) |
+| #2 | 2026-08-11 | AI Agent 与编程 | 海外 | xAI / SpaceXSI 推出 Grok Bot（AI 数字员工 / 金融托管 / 语音客服）生态扩张 | @SpaceXSI | 506.75M | 1,173,862 | [原帖](https://x.com/SpaceXSI/status/2051438210065322244) | 已核实(X接口实测) |
+| #3 | 2026-09-09 | 安全与伦理 | 海外 | Anthropic 核心研究员公开辞职潮（@hilbertspaess / @EvanHub）与巨头集体「踩刹车」 | @hilbertspaess | 438.00M | 2,366,879 | [原帖](https://x.com/hilbertspaess/status/2097476196791709843) | 已核实(X接口实测) |
+| #4 | 2026-09-03 | 前沿模型与智能体 | 海外 | OpenAI 发布 GPT-6 Astra 旗舰模型与全能桌面智能体体系（含 dots） | @OpenAI | 378.53M | 1,686,051 | [原帖](https://x.com/OpenAI/status/2095595741528125780) | 已核实(X接口实测) |
+| #5 | 2026-01-03 | 监管政策与地缘 | 海外 | Grok「一键比基尼/脱衣」病毒梗引爆全球监管风暴（英 Ofcom 调查与西班牙/欧盟重拳限制） | @clashreport | 246.03M | 808,530 | [原帖](https://x.com/clashreport/status/2018650388371521787) | 已核实(X接口实测) |
+| #6 | 2026-11-12 | 硬件算力与资本 | 海外 | 黄仁勋因私人行为调查突然辞任 NVIDIA CEO，11 天后获董事会全票复职 | @JensenHuang | 243.99M | 4,000,744 | [原帖](https://x.com/JensenHuang/status/2122726005219737649) | 已核实(X接口实测) |
+| #7 | 2026-03-31 | AI Agent 与编程 | 海外 | Claude Code 开发者狂飙与 npm 源码意外泄露事件 | @shoucccc | 232.97M | 2,401,808 | [原帖](https://x.com/shoucccc/status/2038894956459290963) | 已核实(X接口实测) |
+| #8 | 2026-02-15 | AI Agent 与编程 | 海外 | 开源本地智能体 OpenClaw（原 Clawdbot/Moltbot）爆火出圈，创始人 Peter Steinberger 加入 OpenAI | @elonmusk | 222.72M | 1,246,918 | [原帖](https://x.com/elonmusk/status/2026019344602288166) | 已核实(X接口实测) |
+| #9 | 2026-06-16 | 硬件算力与资本 | 海外 | SpaceX 斥资 600 亿美元全股票收购 Cursor（Anysphere）并改名 Grok Build | @SpaceXSI | 198.74M | 361,555 | [原帖](https://x.com/SpaceXSI/status/2074915721684086811) | 已核实(X接口实测) |
+| #10 | 2026-06-13 | 监管政策与地缘 | 海外 | 美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网两周 | @AnthropicAI | 191.72M | 605,970 | [原帖](https://x.com/AnthropicAI/status/2065597531644743999) | 已核实(X接口实测) |
 | #11 | 2026-08-28 | 多模态视频 | 中国 | 字节跳动 Seedance 2.0/2.5 视频大模型出海破圈，好莱坞级片段刷屏 | @techhalla | 138.72M | 523,197 | [原帖](https://x.com/techhalla/status/2100526482212712584) | 已核实(X接口实测) |
 | #12 | 2026-03-24 | 多模态视频 | 海外 | OpenAI 宣布关停独立 Sora 视频 App（日烧百万美元算力落幕） | @soraofficialapp | 132.97M | 1,551,291 | [原帖](https://x.com/soraofficialapp/status/2036546752535470382) | 已核实(X接口实测) |
 | #13 | 2026-11-18 | 前沿模型与智能体 | 海外 | Google DeepMind 发布 Gemini 4 Neon / Hydrogen / Argon 系列 | @GoogleDeepMind | 130.67M | 621,931 | [原帖](https://x.com/GoogleDeepMind/status/2123167884411077030) | 已核实(X接口实测) |
@@ -60,7 +60,7 @@
 | #28 | 2026-03-24 | 安全与伦理 | 海外 | 开源组件 litellm 遭 PyPI 供应链投毒攻击（Karpathy 紧急预警） | @karpathy | 70.43M | 75,163 | [原帖](https://x.com/karpathy/status/2036487306585268612) | 已核实(X接口实测) |
 | #29 | 2026-04-17 | 具身智能 | 海外 | @elonmusk：Universal HIGH INCOME via checks issued by the Federal g… | @elonmusk | 69.84M | 289,260 | [原帖](https://x.com/elonmusk/status/2044990537145753894) | 已核实(X接口实测) |
 | #30 | 2026-07-24 | 硬件算力与资本 | 海外 | 黄仁勋开通个人 X 账号首帖联合 NVIDIA 签署「开源模型重要性」公开信 | @JensenHuang | 69.64M | 301,843 | [原帖](https://x.com/JensenHuang/status/2080643682408321103) | 已核实(X接口实测) |
-| #31 | 2026-03-29 | 社会文化出圈 | 海外 | @elonmusk：Tesla AI self-driving will be &gt;10X safer than human d… | @elonmusk | 68.52M | 73,740 | [原帖](https://x.com/elonmusk/status/2038135071836893440) | 已核实(X接口实测) |
+| #31 | 2026-03-29 | 社会文化出圈 | 海外 | @elonmusk：Tesla AI self-driving will be >10X safer than human d… | @elonmusk | 68.52M | 73,740 | [原帖](https://x.com/elonmusk/status/2038135071836893440) | 已核实(X接口实测) |
 | #32 | 2026-02-06 | 社会文化出圈 | 海外 | 特朗普转发含奥巴马夫妇种族争议 AI 片段引爆全美舆论风暴 | @RpsAgainstTrump | 66.20M | 569,887 | [原帖](https://x.com/RpsAgainstTrump/status/2019644111595475407) | 已核实(X接口实测) |
 | #33 | 2026-04-17 | AI Agent 与编程 | 海外 | Anthropic Labs 推出 Claude Design 对话式生成 UI 原型与幻灯片 | @claudeai | 65.73M | 268,462 | [原帖](https://x.com/claudeai/status/2045156267690213649) | 已核实(X接口实测) |
 | #34 | 2026-04-10 | 社会文化出圈 | 海外 | @elonmusk：Relatively smart for a human, but not by AI standards | @elonmusk | 63.71M | 178,369 | [原帖](https://x.com/elonmusk/status/2042488382438482407) | 已核实(X接口实测) |
@@ -231,9 +231,9 @@
   - **一句核心意义**：一次简单的 pip install litellm 即可窃取 SSH 与 API 密钥，Karpathy 转发预警收获 6668 万浏览。
   - **X 代表推文**：https://x.com/karpathy/status/2036487306585268612
 
-- **#31｜@elonmusk：Tesla AI self-driving will be &gt;10X safer than human d…**（2026-03-29 · 社会文化出圈 · 海外）
+- **#31｜@elonmusk：Tesla AI self-driving will be >10X safer than human d…**（2026-03-29 · 社会文化出圈 · 海外）
   - **核心主体**：@elonmusk ｜ **实测 Views**：`68,515,177` ｜ **总互动**：`73,740` ｜ **状态**：已核实(X接口实测)
-  - **一句核心意义**：Tesla AI self-driving will be &gt;10X safer than human driving
+  - **一句核心意义**：Tesla AI self-driving will be >10X safer than human driving
   - **X 代表推文**：https://x.com/elonmusk/status/2038135071836893440
 
 - **#35｜@elonmusk：AI bots will be more human than human**（2026-03-21 · AI Agent 与编程 · 海外）
