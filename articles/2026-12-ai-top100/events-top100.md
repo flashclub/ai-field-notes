@@ -39,7 +39,7 @@
 | #7 | 2026-03-31 | AI Agent 与编程 | 海外 | Claude Code 开发者狂飙与 npm 源码意外泄露事件 | @shoucccc | 232.97M | 2,401,808 | [原帖](https://x.com/shoucccc/status/2038894956459290963) | 已核实(X接口实测) |
 | #8 | 2026-02-15 | AI Agent 与编程 | 海外 | 开源本地智能体 OpenClaw（原 Clawdbot/Moltbot）爆火出圈，创始人 Peter Steinberger 加入 OpenAI | @elonmusk | 222.72M | 1,246,918 | [原帖](https://x.com/elonmusk/status/2026019344602288166) | 已核实(X接口实测) |
 | #9 | 2026-06-16 | 硬件算力与资本 | 海外 | SpaceX 斥资 600 亿美元全股票收购 Cursor（Anysphere）并改名 Grok Build | @SpaceXSI | 198.74M | 361,555 | [原帖](https://x.com/SpaceXSI/status/2074915721684086811) | 已核实(X接口实测) |
-| #10 | 2026-06-13 | 监管政策与地缘 | 海外 | 美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网两周 | @AnthropicAI | 191.72M | 605,970 | [原帖](https://x.com/AnthropicAI/status/2065597531644743999) | 已核实(X接口实测) |
+| #10 | 2026-06-13 | 监管政策与地缘 | 海外 | 美国商务部对 Claude Fable 5 / Mythos 5 下达紧急出口管制禁令，Anthropic 全球断网 18 天 | @AnthropicAI | 191.72M | 605,970 | [原帖](https://x.com/AnthropicAI/status/2065597531644743999) | 已核实(X接口实测) |
 | #11 | 2026-08-28 | 多模态视频 | 中国 | 字节跳动 Seedance 2.0/2.5 视频大模型出海破圈，好莱坞级片段刷屏 | @techhalla | 138.72M | 523,197 | [原帖](https://x.com/techhalla/status/2100526482212712584) | 已核实(X接口实测) |
 | #12 | 2026-03-24 | 多模态视频 | 海外 | OpenAI 宣布关停独立 Sora 视频 App（日烧百万美元算力落幕） | @soraofficialapp | 132.97M | 1,551,291 | [原帖](https://x.com/soraofficialapp/status/2036546752535470382) | 已核实(X接口实测) |
 | #13 | 2026-11-18 | 前沿模型与智能体 | 海外 | Google DeepMind 发布 Gemini 4 Neon / Hydrogen / Argon 系列 | @GoogleDeepMind | 130.67M | 621,931 | [原帖](https://x.com/GoogleDeepMind/status/2123167884411077030) | 已核实(X接口实测) |
